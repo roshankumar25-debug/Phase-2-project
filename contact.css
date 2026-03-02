@@ -1,0 +1,96 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Georgia', serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    background-color: #f0f4ff;
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+/* ===== H1 ===== */
+h1 {
+    font-size: 2.5rem;
+    color: #0b3d91;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid #0b3d91;
+    padding-bottom: 1rem;
+}
+
+/* ===== NAV ===== */
+nav {
+    background-color: #0b3d91;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    max-width: 900px;
+    margin: 0 auto 2rem auto;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+nav a {
+    text-decoration:underline;
+    color: white;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    cursor: pointer;
+}
+
+/* ===== H2 & H3 ===== */
+h2, h3 {
+    color: #0b3d91;
+    margin: 1.5rem auto 0.5rem auto;
+    max-width: 700px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    border-bottom: 2px solid #0b3d91;
+    padding-bottom: 0.3rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+/* ===== PARAGRAPHS ===== */
+p {
+    max-width: 700px;
+    margin: 0.5rem auto;
+    color: #444;
+}
+
+/* ===== LINKS ===== */
+a {
+    color: #0b3d91;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== MEDIA QUERY ===== */
+@media (max-width: 480px) {
+    body {
+        overflow-x: hidden;
+    }
+}

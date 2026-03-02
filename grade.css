@@ -1,0 +1,98 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Georgia', serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    background-color: #f0f4ff;
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+/* ===== H1 ===== */
+h1 {
+    font-size: 2.5rem;
+    color: #0b3d91;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid #0b3d91;
+    padding-bottom: 1rem;
+}
+
+/* ===== NAV ===== */
+nav {
+    background-color: #0b3d91;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    max-width: 900px;
+    margin: 0 auto 2rem auto;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    cursor: pointer;
+}
+
+/* ===== TABLE ===== */
+table {
+    border-collapse:collapse;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+caption {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #0b3d91;
+    margin-bottom: 0.75rem;
+}
+
+th {
+    background-color: #0b3d91;
+    color: white;
+    padding: 0.75rem 1rem;
+    text-align: left;
+}
+
+td {
+    padding: 0.75rem 1rem;
+    color: #444;
+}
+
+/* ===== ZEBRA STRIPES ===== */
+tr:nth-child(even) {
+    background-color: #d6e4ff;
+}
+
+tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* ===== MEDIA QUERY ===== */
+@media (max-width: 480px) {
+    body {
+        overflow-x: hidden;
+    }
+}
